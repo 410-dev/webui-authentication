@@ -1,0 +1,6 @@
+[submodule "lib/libcodablejdbc"]
+	path = lib/libcodablejdbc
+	url = https://github.com/410-dev/libcodablejdbc
+[submodule "lib/libcodablejson"]
+	path = lib/libcodablejson
+	url = https://github.com/410-dev/libcodablejson
