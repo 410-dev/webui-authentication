@@ -80,4 +80,4 @@ DDOS 방어 정책 문자열은 다음과 같은 형식으로 구성됩니다:
   - 기본값은 "Too Many Requests" 입니다.
 
 ## WAR 파일
-- webui-authentication.local.war: Apache Tomcat 호환 CRM 백엔드 API 서비스
+- webui-authentication.local.war: Apache Tomcat 호환 백엔드 API 서비스
